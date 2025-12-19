@@ -22,7 +22,11 @@ while True:
         print_tasks()
     elif w == '3':
         rem = input("What do you want to remove: ")
-        task_list = [row for row in task_list if row[0] != rem]
+        a= input("Are you sure if you want to remove it?(y/n)")
+        if a == 'y':
+            task_list = [row for row in task_list if row[0] != rem]
+        else:
+            pass    
     elif w == '4':
         old_task = input("Which task do you want to edit? ")
         for i, row in enumerate(task_list):
