@@ -2,6 +2,7 @@ def print_tasks():
     task_list.sort()
     for row in task_list:
         print(f"{row}")
+        print(f"Total tasks: {len(task_list)}")
 
 task_list = []
 
